@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Triangles Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="card">
+    <h1>🔺 Triangles</h1>
+
+    <div id="setup">
+      <input id="p1-name" placeholder="Player 1 name" />
+      <input id="p2-name" placeholder="Player 2 name" />
+      <button id="start">Start Game</button>
+    </div>
+
+    <div id="ui" class="hidden">
+      <div id="status"></div>
+
+      <div id="scores">
+        <span id="p1-label"></span>: <span id="p1-score">0</span>
+        &nbsp;|&nbsp;
+        <span id="p2-label"></span>: <span id="p2-score">0</span>
+      </div>
+
+      <button id="restart">Restart</button>
+      <button id="hint">Hint</button>
+    </div>
+  </div>
+
+  <canvas id="gameCanvas" width="600" height="600"></canvas>
+
+  <script src="script.js"></script>
+</body>
+</html>
