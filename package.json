@@ -1,0 +1,15 @@
+{
+  "name": "triangles-game",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "live-server",
+    "test:unit": "jest",
+    "test:e2e": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.35.0",
+    "jest": "^29.0.0",
+    "live-server": "^1.2.2"
+  }
+}
