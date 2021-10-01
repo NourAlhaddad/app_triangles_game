@@ -23,6 +23,17 @@ This project can run in a **Node.js environment** (recommended) or via **Python*
 
 ---
 
+Install Dependencies
+# Game server & dev tools
+npm install live-server --save-dev
+
+# Unit testing
+npm install jest --save-dev
+
+# E2E testing
+npm install @playwright/test --save-dev
+npx playwright install
+
 ### 1️⃣ Node.js Environment (Recommended)
 
 1. **Clone the repository**
